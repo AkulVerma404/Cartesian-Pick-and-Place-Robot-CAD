@@ -1,12 +1,18 @@
 # Cartesian pick-and-place machine
 
-![Cartesian pick-and-place assembly rendered in Autodesk Fusion](media/assembly-render.png)
+![Cartesian pick-and-place assembly rendered in Autodesk Fusion](https://raw.githubusercontent.com/AkulVerma404/Cartesian-Pick-and-Place-Robot-CAD/main/assembly-render.png)
 
 A two-axis gantry for moving a small rigid part between two fixed stations. A timing belt drives horizontal travel, a lead screw raises the gripper, and custom plates connect the guides, motors and gripper.
 
 This is a digital mechanical-design project in Autodesk Fusion. The machine has not been fabricated or load-tested.
 
-[Portfolio PDF](portfolio/Cartesian_PickPlace_Portfolio.pdf) · [Motion video](media/pick-place-cycle.mp4) · [Engineering calculations](engineering/Engineering_Calculations.pdf)
+[Portfolio PDF](https://github.com/AkulVerma404/Cartesian-Pick-and-Place-Robot-CAD/blob/main/Cartesian_PickPlace_Portfolio.pdf) · [Full motion video](https://github.com/AkulVerma404/Cartesian-Pick-and-Place-Robot-CAD/blob/main/pick-place-cycle.mp4) · [Assembly drawing PDF](https://github.com/AkulVerma404/Cartesian-Pick-and-Place-Robot-CAD/blob/main/Assembly.pdf)
+
+## Motion preview
+
+![Animated preview of the pick, lift, transfer, place and return sequence](https://raw.githubusercontent.com/AkulVerma404/Cartesian-Pick-and-Place-Robot-CAD/main/pick-place-cycle.gif)
+
+The preview loops through the full cycle. The [original MP4](https://github.com/AkulVerma404/Cartesian-Pick-and-Place-Robot-CAD/blob/main/pick-place-cycle.mp4) is available at 1280 × 960 resolution. Workpiece motion is manually keyed; this is a kinematic demonstration, not a contact simulation.
 
 ## Design targets
 
@@ -34,7 +40,7 @@ The lift motor's power-off brake is intended for static holding after the axis s
 
 ## Engineering checks
 
-The calculation PDF explains the moving masses, motion timing, motor torque, gripping force, guide loading and simplified stiffness checks. It separates design inputs and assumptions from catalogue references.
+The portfolio summarizes the moving masses, motor torque and gripping force. Inputs and limitations are stated alongside the sizing results.
 
 The main sizing results are:
 
@@ -46,15 +52,11 @@ The main sizing results are:
 
 Motor selection requirements include a factor of two on estimated operating torque. The lift assumes 30% screw efficiency. The grip requirement includes a fourfold handling allowance and assumes a pad friction coefficient of 0.20. These assumptions need physical checks before confirming performance.
 
-## CAD, drawings and component list
+## Assembly drawing
 
-- [Fusion model](cad/Cartesian_PickPlace.f3d): editable presentation working copy, including the saved motion study and render scene.
-- [STEP model](cad/Cartesian_PickPlace.step): neutral export from the verified design release.
-- [Assembly drawing](drawings/Assembly.pdf): the revised native Fusion assembly sheet, preserved as exported.
-- [X-carriage plate](drawings/X_Carriage_Plate.pdf) and [lift backplate](drawings/Lift_Backplate.pdf): nominal reference drawings.
-- [Component list](engineering/bom.csv): CAD component identifiers, quantities, sourcing categories and model references.
+[![Annotated assembly drawing with orthographic and isometric views](https://raw.githubusercontent.com/AkulVerma404/Cartesian-Pick-and-Place-Robot-CAD/main/assembly-drawing.png)](https://github.com/AkulVerma404/Cartesian-Pick-and-Place-Robot-CAD/blob/main/Assembly.pdf)
 
-Bought components are simplified envelopes. The component list's material column records CAD assignments, not the actual construction of every bought part. Included subcomponents are listed separately for CAD traceability; they are not additional purchase orders. Drawings and component choices are not a manufacturing release.
+Click the drawing to open the [full-size vector PDF](https://github.com/AkulVerma404/Cartesian-Pick-and-Place-Robot-CAD/blob/main/Assembly.pdf). This is the revised native Fusion assembly sheet, preserved as exported. It is an engineering reference, not a manufacturing release. Custom plate views are included in the portfolio.
 
 ## Motion and verification
 
