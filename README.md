@@ -83,7 +83,3 @@ The beam and backplate calculations cover only simplified parts of the load path
 - [StepperOnline 17HS19-2004S1 torque curve](https://files.omc-stepperonline.com/17HS19-2004S1_Torque_Curve.pdf)
 - [Oriental Motor PKP series](https://www.orientalmotor.com/products/pdfs/2023-2024/610_PKP_Series.pdf)
 - [DH Robotics PGEA/PGIA catalogue](https://en.dh-robotics.com/wp-content/uploads/2025/06/DH_PGEAPGIA-catalog_V255.pdf)
-
-## Role and scope
-
-Akul Verma. AI tools assisted the CAD development, calculations and documentation. This repository records the digital design and its engineering assumptions; it does not represent a fabricated or certified machine.
